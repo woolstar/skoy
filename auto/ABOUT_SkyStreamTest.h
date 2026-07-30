@@ -13,7 +13,7 @@
 #include <vcl\Buttons.hpp>
 #include <vcl\ExtCtrls.hpp>
 
-#define VERSION "2.3.8"
+#define VERSION "2.4.0"
 
 //----------------------------------------------------------------------------
 class TAboutBox_SkystreamTest : public TForm

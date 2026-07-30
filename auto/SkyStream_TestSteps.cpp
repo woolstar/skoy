@@ -213,6 +213,12 @@ Skystream3_7_Test::Skystream3_7_Test()
 	REGISTER_TEST_STEP("End Test",               EndTest,               true,  		 "None",					false)
 }
 
+
+#define	WITHIN_VCC_LIMITS		WITHIN_RANGE(4.5, 5.5)
+#define	WITHIN_VCC3_LIMITS		WITHIN_RANGE(3.2, 3.4)
+#define	WITHIN_V_COMM_LIMITS	WITHIN_RANGE(4.5, 6.1)
+
+
 void Skystream3_7_Test::GetDUTAndUserInfo()
 {
 	 frmDUTSerial->ShowModal();
@@ -349,10 +355,10 @@ TEST_STEP Skystream3_7_Test::PowerSupplyCheck()
 	SubStep(2, "CHECK: Measured Inverter's Supplies when ON");
 	Log(Results.CurrentSubStepTitle);
 	Measure(VCC);
-	IS VCC WITHIN_RANGE(4.5,	5.5); DBLog(VCC); RETURN_IF_NOT;
+	IS VCC WITHIN_VCC_LIMITS;  DBLog(VCC); RETURN_IF_NOT;
 
 	Measure(VCC3);
-	IS VCC3 WITHIN_RANGE(3.2, 3.4); DBLog(VCC3); RETURN_IF_NOT;
+	IS VCC3 WITHIN_VCC3_LIMITS; DBLog(VCC3); RETURN_IF_NOT;
 
   if (CableVersion) {
 	Measure(VREF);
@@ -386,7 +392,7 @@ TEST_STEP Skystream3_7_Test::PowerSupplyCheck()
   }
 
 	Measure(V_COMM);
-	IS V_COMM WITHIN_RANGE(4.5, 6.1); DBLog(V_COMM); RETURN_IF_NOT;
+	IS V_COMM WITHIN_V_COMM_LIMITS; DBLog(V_COMM); RETURN_IF_NOT;
 	DC_ENA = OFF;
 	RETURN_PASS;
 
@@ -960,19 +966,19 @@ TEST_STEP Skystream3_7_Test:: Startup()
 	SubStep(7.1, "CHECK: Measured Inverter's Supplies when powered from alternator input");
 	Log(Results.CurrentSubStepTitle);
 	Measure(VCC);
-	IS VCC WITHIN_RANGE(4.5,	5.5); DBLog(VCC);
+	IS VCC WITHIN_VCC_LIMITS; DBLog(VCC);
 	if(Results.Status != TResults::ePass) {
 		TestWait(1000) ;
 		Measure(VCC);
-		IS VCC WITHIN_RANGE(4.5, 5.5); DBLog(VCC);
+		IS VCC WITHIN_VCC_LIMITS; DBLog(VCC);
 	}
 	RETURN_IF_NOT;
 
 	Measure(VCC3);
-	IS VCC3 WITHIN_RANGE(3.2, 3.4); DBLog(VCC3); RETURN_IF_NOT;
+	IS VCC3 WITHIN_VCC3_LIMITS; DBLog(VCC3); RETURN_IF_NOT;
 
 	Measure(V_COMM);
-	IS V_COMM WITHIN_RANGE(4.5, 6); DBLog(V_COMM); RETURN_IF_NOT;
+	IS V_COMM WITHIN_V_COMM_LIMITS; DBLog(V_COMM); RETURN_IF_NOT;
 
 	//clear out previous SIP binary stream and go back to text mode only...
 	SkystreamMasterString.Command = "\n";
@@ -1166,13 +1172,13 @@ TEST_STEP Skystream3_7_Test:: GridTest()
 	SubStep(7.1, "CHECK: Measured Inverter's Supplies when powered from alternator input");
 	Log(Results.CurrentSubStepTitle);
 	Measure(VCC);
-	IS VCC WITHIN_RANGE(4.5,	5.5); DBLog(VCC); RETURN_IF_NOT;
+	IS VCC WITHIN_VCC_LIMITS; DBLog(VCC); RETURN_IF_NOT;
 
 	Measure(VCC3);
-	IS VCC3 WITHIN_RANGE(3.2, 3.4); DBLog(VCC3); RETURN_IF_NOT;
+	IS VCC3 WITHIN_VCC3_LIMITS; DBLog(VCC3); RETURN_IF_NOT;
 
 	Measure(V_COMM);
-	IS V_COMM WITHIN_RANGE(4.5, 6); DBLog(V_COMM); RETURN_IF_NOT;
+	IS V_COMM WITHIN_V_COMM_LIMITS; DBLog(V_COMM); RETURN_IF_NOT;
 
 	//clear out previous SIP binary stream and go back to text mode only...
 	SkystreamMasterString.Command = "\n";
