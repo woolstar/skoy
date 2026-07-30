@@ -1,0 +1,5 @@
+{TODO : Add integration time to HP34970A voltage measurements}
+{TODO : FLash Test...}
+{TODO : Serial Numbers of PCBs to scan bar codes (need dialog etc...)}
+{DONE : Change BootLoad to TiBootLoad (because of Sky Boot Load impending)}
+{DONEDO : Lock out tech skpping in ini file...}

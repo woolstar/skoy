@@ -1,0 +1,27 @@
+Microsoft Visual Studio Solution File, Format Version 8.00
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "iComm", "iComm.vcproj", "{E4E78F1E-34C7-4A0F-B42C-6F230A42DAF9}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "iComm_Install", "..\iComm_Install\iComm_Install.vdproj", "{14F4FD2D-28BF-40ED-9BC1-9A5926602371}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfiguration) = preSolution
+		Debug = Debug
+		Release = Release
+	EndGlobalSection
+	GlobalSection(ProjectConfiguration) = postSolution
+		{E4E78F1E-34C7-4A0F-B42C-6F230A42DAF9}.Debug.ActiveCfg = Debug|Win32
+		{E4E78F1E-34C7-4A0F-B42C-6F230A42DAF9}.Debug.Build.0 = Debug|Win32
+		{E4E78F1E-34C7-4A0F-B42C-6F230A42DAF9}.Release.ActiveCfg = Release|Win32
+		{E4E78F1E-34C7-4A0F-B42C-6F230A42DAF9}.Release.Build.0 = Release|Win32
+		{14F4FD2D-28BF-40ED-9BC1-9A5926602371}.Debug.ActiveCfg = Debug
+		{14F4FD2D-28BF-40ED-9BC1-9A5926602371}.Release.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+	EndGlobalSection
+	GlobalSection(ExtensibilityAddIns) = postSolution
+	EndGlobalSection
+EndGlobal

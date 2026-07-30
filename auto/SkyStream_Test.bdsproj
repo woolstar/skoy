@@ -1,0 +1,452 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<PersonalityInfo>
+		<Option>
+			<Option Name="Personality">CPlusPlusBuilder.Personality</Option>
+			<Option Name="ProjectType">CppVCLApplication</Option>
+			<Option Name="Version">1.0</Option>
+			<Option Name="GUID">{44F5E145-0942-495A-8BA0-15C22F236FE9}</Option>
+		</Option>
+	</PersonalityInfo>
+	<CPlusPlusBuilder.Personality>
+		<BCBPROJECT>
+      <project version="10.0">
+        <property category="build.config" name="active" value="0"/>
+        <property category="build.config" name="count" value="1"/>
+        <property category="build.config" name="excludedefaultforzero" value="0"/>
+        <property category="build.config.0" name="builddir" value="Debug"/>
+        <property category="build.config.0" name="key" value="Debug_Build"/>
+        <property category="build.config.0" name="name" value="Debug Build"/>
+        <property category="build.config.0" name="settings.win32b" value="default"/>
+        <property category="build.config.0" name="type" value="Toolset"/>
+        <property category="build.config.0" name="win32.win32b.builddir" value="Debug_Build"/>
+        <property category="build.config.1" name="key" value="Release_Build"/>
+        <property category="build.config.1" name="name" value="Release Build"/>
+        <property category="build.config.1" name="settings.win32b" value="default"/>
+        <property category="build.config.1" name="type" value="Toolset"/>
+        <property category="build.config.1" name="win32.win32b.builddir" value="Release_Build"/>
+        <property category="build.node" name="dontverifylibs" value="0"/>
+        <property category="build.node" name="libraries" value="vclactnband.lib bdertl.lib dbrtl.lib vcldb.lib vcldbx.lib PackageTStringColorGrid.lib vclx.lib bcbsmp.lib vcl.lib rtl.lib"/>
+        <property category="build.node" name="name" value="SkyStream_Test.exe"/>
+        <property category="build.node" name="packages" value="rtl;vcl;dbrtl;vcldb;vclx;bcbsmp;bdertl;vcldbx;ibxpress;bcbie;vclie;inetdb;inet;bcboffice2k;PackageTStringColorGrid"/>
+        <property category="build.node" name="sparelibs" value="rtl.lib vcl.lib bcbsmp.lib vclx.lib PackageTStringColorGrid.lib vcldbx.lib vcldb.lib dbrtl.lib bdertl.lib vclactnband.lib"/>
+        <property category="build.node" name="use_packages" value="0"/>
+        <property category="build.platform" name="active" value="win32"/>
+        <property category="build.platform" name="win32.Debug_Build.toolset" value="win32b"/>
+        <property category="build.platform" name="win32.Release_Build.toolset" value="win32b"/>
+        <property category="build.platform" name="win32.default" value="win32b"/>
+        <property category="build.platform" name="win32.enabled" value="1"/>
+        <property category="build.platform" name="win32.win32b.enabled" value="1"/>
+        <property category="win32.*.win32b.dcc32" name="param.filenames.merge" value="1"/>
+        <property category="win32.*.win32b.tasm32" name="param.listfile.merge" value="1"/>
+        <property category="win32.*.win32b.tasm32" name="param.objfile.merge" value="1"/>
+        <property category="win32.*.win32b.tasm32" name="param.xreffile.merge" value="1"/>
+        <property category="win32.Debug_Build.win32b.bcc32" name="option.D.arg.1" value="_DEBUG"/>
+        <property category="win32.Debug_Build.win32b.bcc32" name="option.D.arg.merge" value="1"/>
+        <property category="win32.Debug_Build.win32b.bcc32" name="option.D.enabled" value="1"/>
+        <property category="win32.Debug_Build.win32b.dcc32" name="option.$D.enabled" value="1"/>
+        <property category="win32.Debug_Build.win32b.dcc32" name="option.$O.enabled" value="0"/>
+        <property category="win32.Debug_Build.win32b.dcc32" name="option.D.arg.1" value="DEBUG"/>
+        <property category="win32.Debug_Build.win32b.dcc32" name="option.D.arg.merge" value="1"/>
+        <property category="win32.Debug_Build.win32b.dcc32" name="option.D.enabled" value="1"/>
+        <property category="win32.Debug_Build.win32b.dcc32" name="option.V.enabled" value="1"/>
+        <property category="win32.Debug_Build.win32b.ilink32" name="option.D.arg.merge" value="1"/>
+        <property category="win32.Debug_Build.win32b.ilink32" name="option.D.enabled" value="1"/>
+        <property category="win32.Debug_Build.win32b.ilink32" name="option.L.arg.1" value="$(BDS)\lib\debug"/>
+        <property category="win32.Debug_Build.win32b.ilink32" name="option.L.arg.merge" value="1"/>
+        <property category="win32.Debug_Build.win32b.ilink32" name="option.L.enabled" value="1"/>
+        <property category="win32.Debug_Build.win32b.tasm32" name="option.z.enabled" value="1"/>
+        <property category="win32.Debug_Build.win32b.tasm32" name="option.zd.enabled" value="0"/>
+        <property category="win32.Debug_Build.win32b.tasm32" name="option.zi.enabled" value="1"/>
+        <property category="win32.Release_Build.win32b.bcc32" name="option.D.arg.1" value="NDEBUG"/>
+        <property category="win32.Release_Build.win32b.bcc32" name="option.D.arg.merge" value="1"/>
+        <property category="win32.Release_Build.win32b.bcc32" name="option.D.enabled" value="1"/>
+        <property category="win32.Release_Build.win32b.bcc32" name="option.O2.enabled" value="1"/>
+        <property category="win32.Release_Build.win32b.bcc32" name="option.k.enabled" value="0"/>
+        <property category="win32.Release_Build.win32b.bcc32" name="option.r.enabled" value="1"/>
+        <property category="win32.Release_Build.win32b.bcc32" name="option.vi.enabled" value="1"/>
+        <property category="win32.Release_Build.win32b.dcc32" name="option.$D.enabled" value="0"/>
+        <property category="win32.Release_Build.win32b.dcc32" name="option.$O.enabled" value="1"/>
+        <property category="win32.Release_Build.win32b.dcc32" name="option.V.enabled" value="0"/>
+        <property category="win32.Release_Build.win32b.ilink32" name="option.L.arg.1" value="$(BDS)\lib\release"/>
+        <property category="win32.Release_Build.win32b.ilink32" name="option.L.arg.merge" value="1"/>
+        <property category="win32.Release_Build.win32b.ilink32" name="option.L.enabled" value="1"/>
+        <property category="win32.Release_Build.win32b.tasm32" name="option.z.enabled" value="0"/>
+        <property category="win32.Release_Build.win32b.tasm32" name="option.zd.enabled" value="0"/>
+        <property category="win32.Release_Build.win32b.tasm32" name="option.zi.enabled" value="0"/>
+        <property category="win32.Release_Build.win32b.tasm32" name="option.zn.enabled" value="1"/>
+        <optionset name="all_configurations">
+          <property category="node" name="displayname" value="All Configurations"/>
+          <property category="win32.*.win32b.bcc32" name="container.SelectedOptimizations.containerenabled" value="0"/>
+          <property category="win32.*.win32b.bcc32" name="container.SelectedWarnings.containerenabled" value="1"/>
+          <property category="win32.*.win32b.bcc32" name="option.4.enabled" value="0"/>
+          <property category="win32.*.win32b.bcc32" name="option.5.enabled" value="0"/>
+          <property category="win32.*.win32b.bcc32" name="option.6.enabled" value="0"/>
+          <property category="win32.*.win32b.bcc32" name="option.A.enabled" value="0"/>
+          <property category="win32.*.win32b.bcc32" name="option.AK.enabled" value="0"/>
+          <property category="win32.*.win32b.bcc32" name="option.AU.enabled" value="0"/>
+          <property category="win32.*.win32b.bcc32" name="option.H=.arg.1" value="$(BDS)\lib\vcl100.csm"/>
+          <property category="win32.*.win32b.bcc32" name="option.H=.arg.merge" value="0"/>
+          <property category="win32.*.win32b.bcc32" name="option.H=.enabled" value="0"/>
+          <property category="win32.*.win32b.bcc32" name="option.Hc.enabled" value="0"/>
+          <property category="win32.*.win32b.bcc32" name="option.He.enabled" value="0"/>
+          <property category="win32.*.win32b.bcc32" name="option.Hs.enabled" value="0"/>
+          <property category="win32.*.win32b.bcc32" name="option.I.arg.1" value="Inverter_Time"/>
+          <property category="win32.*.win32b.bcc32" name="option.I.arg.10" value="$(BDS)\ObjRepos\Cpp"/>
+          <property category="win32.*.win32b.bcc32" name="option.I.arg.11" value="Drivers\SkyStream3_7_HostSerial"/>
+          <property category="win32.*.win32b.bcc32" name="option.I.arg.12" value="Drivers\SerialPort"/>
+          <property category="win32.*.win32b.bcc32" name="option.I.arg.13" value="Drivers\HP34970A"/>
+          <property category="win32.*.win32b.bcc32" name="option.I.arg.14" value="..\testexec"/>
+          <property category="win32.*.win32b.bcc32" name="option.I.arg.15" value="$(BDS)\include"/>
+          <property category="win32.*.win32b.bcc32" name="option.I.arg.16" value="$(BDS)\include\vcl"/>
+          <property category="win32.*.win32b.bcc32" name="option.I.arg.17" value="$(BDS)\include\dinkumware"/>
+          <property category="win32.*.win32b.bcc32" name="option.I.arg.18" value="."/>
+          <property category="win32.*.win32b.bcc32" name="option.I.arg.2" value="SIP_Protocol"/>
+          <property category="win32.*.win32b.bcc32" name="option.I.arg.3" value="Calibration\unused"/>
+          <property category="win32.*.win32b.bcc32" name="option.I.arg.4" value="SkyLoad2"/>
+          <property category="win32.*.win32b.bcc32" name="option.I.arg.5" value="TiBL2"/>
+          <property category="win32.*.win32b.bcc32" name="option.I.arg.6" value="..\testexec"/>
+          <property category="win32.*.win32b.bcc32" name="option.I.arg.7" value="Drivers\HP34970A"/>
+          <property category="win32.*.win32b.bcc32" name="option.I.arg.8" value="Drivers\SerialPort"/>
+          <property category="win32.*.win32b.bcc32" name="option.I.arg.9" value="Calibration"/>
+          <property category="win32.*.win32b.bcc32" name="option.I.arg.merge" value="1"/>
+          <property category="win32.*.win32b.bcc32" name="option.I.enabled" value="1"/>
+          <property category="win32.*.win32b.bcc32" name="option.Jgi.enabled" value="0"/>
+          <property category="win32.*.win32b.bcc32" name="option.Jgx.enabled" value="0"/>
+          <property category="win32.*.win32b.bcc32" name="option.O1.enabled" value="0"/>
+          <property category="win32.*.win32b.bcc32" name="option.O2.enabled" value="0"/>
+          <property category="win32.*.win32b.bcc32" name="option.Od.enabled" value="1"/>
+          <property category="win32.*.win32b.bcc32" name="option.V0.enabled" value="0"/>
+          <property category="win32.*.win32b.bcc32" name="option.V1.enabled" value="0"/>
+          <property category="win32.*.win32b.bcc32" name="option.Ve.enabled" value="1"/>
+          <property category="win32.*.win32b.bcc32" name="option.Vmd.enabled" value="0"/>
+          <property category="win32.*.win32b.bcc32" name="option.Vmm.enabled" value="0"/>
+          <property category="win32.*.win32b.bcc32" name="option.Vms.enabled" value="0"/>
+          <property category="win32.*.win32b.bcc32" name="option.Vx.enabled" value="1"/>
+          <property category="win32.*.win32b.bcc32" name="option.X.enabled" value="0"/>
+          <property category="win32.*.win32b.bcc32" name="option.align-1.enabled" value="0"/>
+          <property category="win32.*.win32b.bcc32" name="option.align-2.enabled" value="0"/>
+          <property category="win32.*.win32b.bcc32" name="option.align-3.enabled" value="0"/>
+          <property category="win32.*.win32b.bcc32" name="option.align-5.enabled" value="0"/>
+          <property category="win32.*.win32b.bcc32" name="option.b.enabled" value="0"/>
+          <property category="win32.*.win32b.bcc32" name="option.disablewarns.enabled" value="0"/>
+          <property category="win32.*.win32b.bcc32" name="option.infomsgs.enabled" value="1"/>
+          <property category="win32.*.win32b.bcc32" name="option.k.enabled" value="1"/>
+          <property category="win32.*.win32b.bcc32" name="option.noregistervars.enabled" value="1"/>
+          <property category="win32.*.win32b.bcc32" name="option.p.enabled" value="0"/>
+          <property category="win32.*.win32b.bcc32" name="option.pm.enabled" value="0"/>
+          <property category="win32.*.win32b.bcc32" name="option.pr.enabled" value="0"/>
+          <property category="win32.*.win32b.bcc32" name="option.ps.enabled" value="0"/>
+          <property category="win32.*.win32b.bcc32" name="option.r.enabled" value="0"/>
+          <property category="win32.*.win32b.bcc32" name="option.rd.enabled" value="0"/>
+          <property category="win32.*.win32b.bcc32" name="option.sysdefines.arg.1" value="_RTLDLL"/>
+          <property category="win32.*.win32b.bcc32" name="option.sysdefines.arg.2" value="NO_STRICT"/>
+          <property category="win32.*.win32b.bcc32" name="option.sysdefines.arg.merge" value="1"/>
+          <property category="win32.*.win32b.bcc32" name="option.sysdefines.enabled" value="1"/>
+          <property category="win32.*.win32b.bcc32" name="option.tW.enabled" value="1"/>
+          <property category="win32.*.win32b.bcc32" name="option.tWM.enabled" value="1"/>
+          <property category="win32.*.win32b.bcc32" name="option.v.enabled" value="1"/>
+          <property category="win32.*.win32b.bcc32" name="option.vi.enabled" value="0"/>
+          <property category="win32.*.win32b.bcc32" name="option.w.enabled" value="0"/>
+          <property category="win32.*.win32b.bcc32" name="option.y.enabled" value="1"/>
+          <property category="win32.*.win32b.brcc32" name="option.D.arg.1" value="_DEBUG"/>
+          <property category="win32.*.win32b.brcc32" name="option.D.arg.merge" value="1"/>
+          <property category="win32.*.win32b.brcc32" name="option.D.enabled" value="0"/>
+          <property category="win32.*.win32b.brcc32" name="option.INCLUDEPATH.arg.1" value="Drivers\SerialPort"/>
+          <property category="win32.*.win32b.brcc32" name="option.INCLUDEPATH.arg.2" value="Drivers\HP34970A"/>
+          <property category="win32.*.win32b.brcc32" name="option.INCLUDEPATH.arg.3" value="..\testexec"/>
+          <property category="win32.*.win32b.brcc32" name="option.INCLUDEPATH.arg.4" value="$(BDS)\include"/>
+          <property category="win32.*.win32b.brcc32" name="option.INCLUDEPATH.arg.5" value="$(BDS)\include\vcl"/>
+          <property category="win32.*.win32b.brcc32" name="option.INCLUDEPATH.arg.6" value="$(BDS)\include\dinkumware"/>
+          <property category="win32.*.win32b.brcc32" name="option.INCLUDEPATH.arg.merge" value="1"/>
+          <property category="win32.*.win32b.brcc32" name="option.INCLUDEPATH.enabled" value="1"/>
+          <property category="win32.*.win32b.dcc32" name="option.$.arg.1" value="YD"/>
+          <property category="win32.*.win32b.dcc32" name="option.$.arg.2" value="W"/>
+          <property category="win32.*.win32b.dcc32" name="option.$.arg.merge" value="1"/>
+          <property category="win32.*.win32b.dcc32" name="option.$.enabled" value="1"/>
+          <property category="win32.*.win32b.dcc32" name="option.$O.enabled" value="0"/>
+          <property category="win32.*.win32b.dcc32" name="option.I.arg.1" value="Inverter_Time"/>
+          <property category="win32.*.win32b.dcc32" name="option.I.arg.10" value="Calibration"/>
+          <property category="win32.*.win32b.dcc32" name="option.I.arg.11" value="$(BDS)\ObjRepos\Cpp"/>
+          <property category="win32.*.win32b.dcc32" name="option.I.arg.12" value="Drivers\SkyStream3_7_HostSerial"/>
+          <property category="win32.*.win32b.dcc32" name="option.I.arg.13" value="..\testexec"/>
+          <property category="win32.*.win32b.dcc32" name="option.I.arg.14" value="Drivers\HP34970A"/>
+          <property category="win32.*.win32b.dcc32" name="option.I.arg.15" value="Drivers\SerialPort"/>
+          <property category="win32.*.win32b.dcc32" name="option.I.arg.2" value="SIP_Protocol"/>
+          <property category="win32.*.win32b.dcc32" name="option.I.arg.3" value="Calibration\unused"/>
+          <property category="win32.*.win32b.dcc32" name="option.I.arg.4" value="SkyLoad2"/>
+          <property category="win32.*.win32b.dcc32" name="option.I.arg.5" value="TiBL2"/>
+          <property category="win32.*.win32b.dcc32" name="option.I.arg.6" value="BootLoader"/>
+          <property category="win32.*.win32b.dcc32" name="option.I.arg.7" value="..\testexec"/>
+          <property category="win32.*.win32b.dcc32" name="option.I.arg.8" value="Drivers\HP34970A"/>
+          <property category="win32.*.win32b.dcc32" name="option.I.arg.9" value="Drivers\SerialPort"/>
+          <property category="win32.*.win32b.dcc32" name="option.I.arg.merge" value="1"/>
+          <property category="win32.*.win32b.dcc32" name="option.I.enabled" value="0"/>
+          <property category="win32.*.win32b.dcc32" name="option.M.enabled" value="1"/>
+          <property category="win32.*.win32b.dcc32" name="option.O.arg.1" value="Inverter_Time"/>
+          <property category="win32.*.win32b.dcc32" name="option.O.arg.10" value="Calibration"/>
+          <property category="win32.*.win32b.dcc32" name="option.O.arg.11" value="$(BDS)\ObjRepos\Cpp"/>
+          <property category="win32.*.win32b.dcc32" name="option.O.arg.12" value="Drivers\SkyStream3_7_HostSerial"/>
+          <property category="win32.*.win32b.dcc32" name="option.O.arg.13" value="..\testexec"/>
+          <property category="win32.*.win32b.dcc32" name="option.O.arg.14" value="Drivers\HP34970A"/>
+          <property category="win32.*.win32b.dcc32" name="option.O.arg.15" value="Drivers\SerialPort"/>
+          <property category="win32.*.win32b.dcc32" name="option.O.arg.2" value="SIP_Protocol"/>
+          <property category="win32.*.win32b.dcc32" name="option.O.arg.3" value="Calibration\unused"/>
+          <property category="win32.*.win32b.dcc32" name="option.O.arg.4" value="SkyLoad2"/>
+          <property category="win32.*.win32b.dcc32" name="option.O.arg.5" value="TiBL2"/>
+          <property category="win32.*.win32b.dcc32" name="option.O.arg.6" value="BootLoader"/>
+          <property category="win32.*.win32b.dcc32" name="option.O.arg.7" value="..\testexec"/>
+          <property category="win32.*.win32b.dcc32" name="option.O.arg.8" value="Drivers\HP34970A"/>
+          <property category="win32.*.win32b.dcc32" name="option.O.arg.9" value="Drivers\SerialPort"/>
+          <property category="win32.*.win32b.dcc32" name="option.O.arg.merge" value="1"/>
+          <property category="win32.*.win32b.dcc32" name="option.O.enabled" value="0"/>
+          <property category="win32.*.win32b.dcc32" name="option.R.arg.1" value="Inverter_Time"/>
+          <property category="win32.*.win32b.dcc32" name="option.R.arg.10" value="Calibration"/>
+          <property category="win32.*.win32b.dcc32" name="option.R.arg.11" value="$(BDS)\ObjRepos\Cpp"/>
+          <property category="win32.*.win32b.dcc32" name="option.R.arg.12" value="Drivers\SkyStream3_7_HostSerial"/>
+          <property category="win32.*.win32b.dcc32" name="option.R.arg.13" value="..\testexec"/>
+          <property category="win32.*.win32b.dcc32" name="option.R.arg.14" value="Drivers\HP34970A"/>
+          <property category="win32.*.win32b.dcc32" name="option.R.arg.15" value="Drivers\SerialPort"/>
+          <property category="win32.*.win32b.dcc32" name="option.R.arg.2" value="SIP_Protocol"/>
+          <property category="win32.*.win32b.dcc32" name="option.R.arg.3" value="Calibration\unused"/>
+          <property category="win32.*.win32b.dcc32" name="option.R.arg.4" value="SkyLoad2"/>
+          <property category="win32.*.win32b.dcc32" name="option.R.arg.5" value="TiBL2"/>
+          <property category="win32.*.win32b.dcc32" name="option.R.arg.6" value="BootLoader"/>
+          <property category="win32.*.win32b.dcc32" name="option.R.arg.7" value="..\testexec"/>
+          <property category="win32.*.win32b.dcc32" name="option.R.arg.8" value="Drivers\HP34970A"/>
+          <property category="win32.*.win32b.dcc32" name="option.R.arg.9" value="Drivers\SerialPort"/>
+          <property category="win32.*.win32b.dcc32" name="option.R.arg.merge" value="1"/>
+          <property category="win32.*.win32b.dcc32" name="option.R.enabled" value="0"/>
+          <property category="win32.*.win32b.dcc32" name="option.U.arg.1" value="Inverter_Time"/>
+          <property category="win32.*.win32b.dcc32" name="option.U.arg.10" value="$(BDS)\ObjRepos\Cpp"/>
+          <property category="win32.*.win32b.dcc32" name="option.U.arg.11" value="Drivers\SkyStream3_7_HostSerial"/>
+          <property category="win32.*.win32b.dcc32" name="option.U.arg.12" value="..\testexec"/>
+          <property category="win32.*.win32b.dcc32" name="option.U.arg.13" value="Drivers\HP34970A"/>
+          <property category="win32.*.win32b.dcc32" name="option.U.arg.14" value="Drivers\SerialPort"/>
+          <property category="win32.*.win32b.dcc32" name="option.U.arg.15" value=".\"/>
+          <property category="win32.*.win32b.dcc32" name="option.U.arg.16" value="$(BDS)\lib"/>
+          <property category="win32.*.win32b.dcc32" name="option.U.arg.17" value="$(BDS)\lib\obj"/>
+          <property category="win32.*.win32b.dcc32" name="option.U.arg.2" value="SIP_Protocol"/>
+          <property category="win32.*.win32b.dcc32" name="option.U.arg.3" value="Calibration\unused"/>
+          <property category="win32.*.win32b.dcc32" name="option.U.arg.4" value="SkyLoad2"/>
+          <property category="win32.*.win32b.dcc32" name="option.U.arg.5" value="TiBL2"/>
+          <property category="win32.*.win32b.dcc32" name="option.U.arg.6" value="..\testexec"/>
+          <property category="win32.*.win32b.dcc32" name="option.U.arg.7" value="Drivers\HP34970A"/>
+          <property category="win32.*.win32b.dcc32" name="option.U.arg.8" value="Drivers\SerialPort"/>
+          <property category="win32.*.win32b.dcc32" name="option.U.arg.9" value="Calibration"/>
+          <property category="win32.*.win32b.dcc32" name="option.U.arg.merge" value="1"/>
+          <property category="win32.*.win32b.dcc32" name="option.U.enabled" value="1"/>
+          <property category="win32.*.win32b.dcc32" name="param.filenames.merge" value="1"/>
+          <property category="win32.*.win32b.idl2cpp" name="option.I.arg.1" value="Inverter_Time"/>
+          <property category="win32.*.win32b.idl2cpp" name="option.I.arg.2" value="SIP_Protocol"/>
+          <property category="win32.*.win32b.idl2cpp" name="option.I.arg.3" value="..\testexec"/>
+          <property category="win32.*.win32b.idl2cpp" name="option.I.arg.4" value="Drivers\HP34970A"/>
+          <property category="win32.*.win32b.idl2cpp" name="option.I.arg.5" value="Drivers\SerialPort"/>
+          <property category="win32.*.win32b.idl2cpp" name="option.I.arg.6" value="Drivers\SkyStream3_7_HostSerial"/>
+          <property category="win32.*.win32b.idl2cpp" name="option.I.arg.7" value="Calibration"/>
+          <property category="win32.*.win32b.idl2cpp" name="option.I.arg.8" value="TiBL2"/>
+          <property category="win32.*.win32b.idl2cpp" name="option.I.arg.9" value="SkyLoad2"/>
+          <property category="win32.*.win32b.idl2cpp" name="option.I.arg.merge" value="1"/>
+          <property category="win32.*.win32b.idl2cpp" name="option.I.enabled" value="1"/>
+          <property category="win32.*.win32b.ilink32" name="container.SelectedWarnings.containerenabled" value="1"/>
+          <property category="win32.*.win32b.ilink32" name="option.-w-.enabled" value="0"/>
+          <property category="win32.*.win32b.ilink32" name="option.D.arg" value="&quot;&quot;"/>
+          <property category="win32.*.win32b.ilink32" name="option.D.arg.merge" value="1"/>
+          <property category="win32.*.win32b.ilink32" name="option.D.enabled" value="1"/>
+          <property category="win32.*.win32b.ilink32" name="option.Gpd.enabled" value="1"/>
+          <property category="win32.*.win32b.ilink32" name="option.GpdGpr.enabled" value="0"/>
+          <property category="win32.*.win32b.ilink32" name="option.Gpr.enabled" value="0"/>
+          <property category="win32.*.win32b.ilink32" name="option.L.arg.1" value="Inverter_Time"/>
+          <property category="win32.*.win32b.ilink32" name="option.L.arg.10" value="$(BDS)\ObjRepos\Cpp"/>
+          <property category="win32.*.win32b.ilink32" name="option.L.arg.11" value="Drivers\SkyStream3_7_HostSerial"/>
+          <property category="win32.*.win32b.ilink32" name="option.L.arg.12" value="Drivers\SerialPort"/>
+          <property category="win32.*.win32b.ilink32" name="option.L.arg.13" value="Drivers\HP34970A"/>
+          <property category="win32.*.win32b.ilink32" name="option.L.arg.14" value="..\testexec"/>
+          <property category="win32.*.win32b.ilink32" name="option.L.arg.15" value="$(BDS)\lib\obj"/>
+          <property category="win32.*.win32b.ilink32" name="option.L.arg.16" value="$(BDS)\lib"/>
+          <property category="win32.*.win32b.ilink32" name="option.L.arg.17" value="C:\Program Files\Borland\BDS\4.0\lib\psdk"/>
+          <property category="win32.*.win32b.ilink32" name="option.L.arg.18" value="$(BDS)\lib\psdk"/>
+          <property category="win32.*.win32b.ilink32" name="option.L.arg.2" value="SIP_Protocol"/>
+          <property category="win32.*.win32b.ilink32" name="option.L.arg.3" value="..\..\Bpl"/>
+          <property category="win32.*.win32b.ilink32" name="option.L.arg.4" value="SkyLoad2"/>
+          <property category="win32.*.win32b.ilink32" name="option.L.arg.5" value="TiBL2"/>
+          <property category="win32.*.win32b.ilink32" name="option.L.arg.6" value="..\testexec"/>
+          <property category="win32.*.win32b.ilink32" name="option.L.arg.7" value="Drivers\HP34970A"/>
+          <property category="win32.*.win32b.ilink32" name="option.L.arg.8" value="Drivers\SerialPort"/>
+          <property category="win32.*.win32b.ilink32" name="option.L.arg.9" value="Calibration"/>
+          <property category="win32.*.win32b.ilink32" name="option.L.arg.merge" value="1"/>
+          <property category="win32.*.win32b.ilink32" name="option.L.enabled" value="1"/>
+          <property category="win32.*.win32b.ilink32" name="option.Tpe.enabled" value="1"/>
+          <property category="win32.*.win32b.ilink32" name="option.aa.enabled" value="1"/>
+          <property category="win32.*.win32b.ilink32" name="option.dynamicrtl.enabled" value="0"/>
+          <property category="win32.*.win32b.ilink32" name="option.j.arg.1" value="Inverter_Time"/>
+          <property category="win32.*.win32b.ilink32" name="option.j.arg.10" value="Drivers\SerialPort"/>
+          <property category="win32.*.win32b.ilink32" name="option.j.arg.11" value="Calibration"/>
+          <property category="win32.*.win32b.ilink32" name="option.j.arg.12" value="$(BDS)\ObjRepos\Cpp"/>
+          <property category="win32.*.win32b.ilink32" name="option.j.arg.13" value="Drivers\SkyStream3_7_HostSerial"/>
+          <property category="win32.*.win32b.ilink32" name="option.j.arg.14" value="..\testexec"/>
+          <property category="win32.*.win32b.ilink32" name="option.j.arg.15" value="Drivers\HP34970A"/>
+          <property category="win32.*.win32b.ilink32" name="option.j.arg.16" value="Drivers\SerialPort"/>
+          <property category="win32.*.win32b.ilink32" name="option.j.arg.2" value="SIP_Protocol"/>
+          <property category="win32.*.win32b.ilink32" name="option.j.arg.3" value="..\..\Bpl"/>
+          <property category="win32.*.win32b.ilink32" name="option.j.arg.4" value="Calibration\unused"/>
+          <property category="win32.*.win32b.ilink32" name="option.j.arg.5" value="SkyLoad2"/>
+          <property category="win32.*.win32b.ilink32" name="option.j.arg.6" value="TiBL2"/>
+          <property category="win32.*.win32b.ilink32" name="option.j.arg.7" value="BootLoader"/>
+          <property category="win32.*.win32b.ilink32" name="option.j.arg.8" value="..\testexec"/>
+          <property category="win32.*.win32b.ilink32" name="option.j.arg.9" value="Drivers\HP34970A"/>
+          <property category="win32.*.win32b.ilink32" name="option.j.arg.merge" value="1"/>
+          <property category="win32.*.win32b.ilink32" name="option.j.enabled" value="0"/>
+          <property category="win32.*.win32b.ilink32" name="option.m.enabled" value="0"/>
+          <property category="win32.*.win32b.ilink32" name="option.map_segments.enabled" value="0"/>
+          <property category="win32.*.win32b.ilink32" name="option.outputdir.arg.1" value="."/>
+          <property category="win32.*.win32b.ilink32" name="option.outputdir.arg.merge" value="1"/>
+          <property category="win32.*.win32b.ilink32" name="option.outputdir.enabled" value="1"/>
+          <property category="win32.*.win32b.ilink32" name="option.s.enabled" value="0"/>
+          <property category="win32.*.win32b.ilink32" name="option.v.enabled" value="1"/>
+          <property category="win32.*.win32b.ilink32" name="option.w.enabled" value="0"/>
+          <property category="win32.*.win32b.ilink32" name="param.libfiles.1" value="$(LIBRARIES)"/>
+          <property category="win32.*.win32b.ilink32" name="param.libfiles.2" value="import32.lib"/>
+          <property category="win32.*.win32b.ilink32" name="param.libfiles.3" value="cp32mti.lib"/>
+          <property category="win32.*.win32b.ilink32" name="param.libfiles.merge" value="1"/>
+          <property category="win32.*.win32b.ilink32" name="param.objfiles.1" value="c0w32.obj"/>
+          <property category="win32.*.win32b.ilink32" name="param.objfiles.2" value="$(PACKAGES)"/>
+          <property category="win32.*.win32b.ilink32" name="param.objfiles.3" value="Memmgr.Lib"/>
+          <property category="win32.*.win32b.ilink32" name="param.objfiles.4" value="sysinit.obj"/>
+          <property category="win32.*.win32b.ilink32" name="param.objfiles.merge" value="1"/>
+          <property category="win32.*.win32b.tasm32" name="option.d.arg.1" value="_DEBUG"/>
+          <property category="win32.*.win32b.tasm32" name="option.d.arg.merge" value="1"/>
+          <property category="win32.*.win32b.tasm32" name="option.d.enabled" value="1"/>
+          <property category="win32.*.win32b.tasm32" name="option.i.arg.1" value="Drivers\SerialPort"/>
+          <property category="win32.*.win32b.tasm32" name="option.i.arg.2" value="Drivers\HP34970A"/>
+          <property category="win32.*.win32b.tasm32" name="option.i.arg.3" value="..\testexec"/>
+          <property category="win32.*.win32b.tasm32" name="option.i.arg.4" value="$(BDS)\include"/>
+          <property category="win32.*.win32b.tasm32" name="option.i.arg.5" value="$(BDS)\include\vcl"/>
+          <property category="win32.*.win32b.tasm32" name="option.i.arg.6" value="$(BDS)\include\dinkumware"/>
+          <property category="win32.*.win32b.tasm32" name="option.i.arg.merge" value="1"/>
+          <property category="win32.*.win32b.tasm32" name="option.i.enabled" value="1"/>
+          <property category="win32.*.win32b.tasm32" name="option.w2.enabled" value="1"/>
+          <property category="win32.*.win32b.tasm32" name="param.listfile.merge" value="1"/>
+          <property category="win32.*.win32b.tasm32" name="param.objfile.merge" value="1"/>
+          <property category="win32.*.win32b.tasm32" name="param.xreffile.merge" value="1"/>
+        </optionset>
+      </project>
+      <FILELIST>
+        <FILE FILENAME="SkyStream_TestSteps.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="SkyStream_TestSteps" FORMNAME="" DESIGNCLASS=""/>
+        <FILE FILENAME="SkyStream_TestReporting.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="SkyStream_TestReporting" FORMNAME="" DESIGNCLASS="" ADDITIONAL="SkyStream_TestReporting.h"/>
+        <FILE FILENAME="DUTBarCode.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="DUTBarCode" FORMNAME="frmDUTSerial" DESIGNCLASS="" ADDITIONAL="DUTBarCode.h"/>
+        <FILE FILENAME="MyInstruments.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="MyInstruments" FORMNAME="" DESIGNCLASS="" ADDITIONAL="MyInstruments.h"/>
+        <FILE FILENAME="..\testexec\frmTestExec.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="frmTestExec" FORMNAME="frmTestExecutive" DESIGNCLASS=""/>
+        <FILE FILENAME="Drivers\HP34970A\HP34970A_Driver.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="HP34970A_Driver" FORMNAME="" DESIGNCLASS=""/>
+        <FILE FILENAME="Drivers\SerialPort\SerialPort.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="SerialPort" FORMNAME="" DESIGNCLASS=""/>
+        <FILE FILENAME="Drivers\SkyStream3_7_HostSerial\SkyStreamTextComm.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="SkyStreamTextComm" FORMNAME="" DESIGNCLASS="" ADDITIONAL="Drivers\SkyStream3_7_HostSerial\SkyStreamTextComm.h"/>
+        <FILE FILENAME="..\testexec\TestSuite.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="TestSuite" FORMNAME="" DESIGNCLASS="" ADDITIONAL="..\testexec\TestSuite.h"/>
+        <FILE FILENAME="..\testexec\TestExecutive.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="TestExecutive" FORMNAME="" DESIGNCLASS="" ADDITIONAL="..\testexec\TestExecutive.h"/>
+        <FILE FILENAME="..\testexec\Measurements.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="Measurements" FORMNAME="" DESIGNCLASS="" ADDITIONAL="..\testexec\Measurements.h"/>
+        <FILE FILENAME="..\testexec\UserInfo.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="UserInfo" FORMNAME="frmUserInfo" DESIGNCLASS="" ADDITIONAL="..\testexec\UserInfo.h"/>
+        <FILE FILENAME="Calibration\Access.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="Access" FORMNAME="" DESIGNCLASS=""/>
+        <FILE FILENAME="Calibration\CALIB.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="CALIB" FORMNAME="" DESIGNCLASS=""/>
+        <FILE FILENAME="Calibration\Event.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="Event" FORMNAME="" DESIGNCLASS=""/>
+        <FILE FILENAME="Calibration\filename.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="filename" FORMNAME="" DESIGNCLASS=""/>
+        <FILE FILENAME="Calibration\iComm.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="iComm" FORMNAME="" DESIGNCLASS=""/>
+        <FILE FILENAME="Calibration\inifile.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="inifile" FORMNAME="" DESIGNCLASS=""/>
+        <FILE FILENAME="Calibration\Report.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="Report" FORMNAME="" DESIGNCLASS=""/>
+        <FILE FILENAME="Calibration\stdafx.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="stdafx" FORMNAME="" DESIGNCLASS=""/>
+        <FILE FILENAME="TiBL2\ABOUT_TiBL.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="ABOUT_TiBL" FORMNAME="AboutBox_TiBL" DESIGNCLASS="" ADDITIONAL="TiBL2\ABOUT_TiBL.h"/>
+        <FILE FILENAME="TiBL2\TIBLEngine.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="TIBLEngine" FORMNAME="" DESIGNCLASS=""/>
+        <FILE FILENAME="TiBL2\TiBL_Test.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="TiBL_Test" FORMNAME="" DESIGNCLASS="" ADDITIONAL="TiBL2\TiBL_Test.h"/>
+        <FILE FILENAME="SkyStream_Test.todo" CONTAINERID="ToDo" LOCALCOMMAND="" UNITNAME="SkyStream_Test" FORMNAME="" DESIGNCLASS=""/>
+        <FILE FILENAME="SkyLoad2\ABOUT_SkyLoad2.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="ABOUT_SkyLoad2" FORMNAME="AboutBox_SkyLoad2" DESIGNCLASS="" ADDITIONAL="SkyLoad2\ABOUT_SkyLoad2.h"/>
+        <FILE FILENAME="ABOUT_SkyStreamTest.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="ABOUT_SkyStreamTest" FORMNAME="AboutBox_SkystreamTest" DESIGNCLASS="" ADDITIONAL="ABOUT_SkyStreamTest.h"/>
+        <FILE FILENAME="SkyStream_Test.res" CONTAINERID="ResTool" LOCALCOMMAND="" UNITNAME="SkyStream_Test.res" FORMNAME="" DESIGNCLASS=""/>
+        <FILE FILENAME="SkyStream_Test.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="SkyStream_Test" FORMNAME="" DESIGNCLASS=""/>
+        <FILE FILENAME="SkyLoad2\Coff.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="Coff" FORMNAME="" DESIGNCLASS=""/>
+        <FILE FILENAME="SkyLoad2\FlashLoad.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="FlashLoad" FORMNAME="" DESIGNCLASS=""/>
+        <FILE FILENAME="SkyLoad2\HowToUse.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="HowToUse" FORMNAME="HowToUseForm" DESIGNCLASS="" ADDITIONAL="SkyLoad2\HowToUse.h"/>
+        <FILE FILENAME="SkyLoad2\SkyLoad.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="SkyLoad" FORMNAME="frmSkyLoad2" DESIGNCLASS="" ADDITIONAL="SkyLoad2\SkyLoad.h"/>
+        <FILE FILENAME="SIP_Protocol\SIPTransmit.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="SIPTransmit" FORMNAME="" DESIGNCLASS=""/>
+        <FILE FILENAME="SIP_Protocol\SIPReceive.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="SIPReceive" FORMNAME="" DESIGNCLASS=""/>
+        <FILE FILENAME="SIP_Protocol\SIP_Parse.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="SIP_Parse" FORMNAME="" DESIGNCLASS=""/>
+        <FILE FILENAME="SIP_Protocol\SIPComm.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="SIPComm" FORMNAME="" DESIGNCLASS=""/>
+        <FILE FILENAME="Inverter_Time\daytime.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="daytime" FORMNAME="" DESIGNCLASS=""/>
+        <FILE FILENAME="SIP_Protocol\CRC.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="CRC" FORMNAME="" DESIGNCLASS=""/>
+        <FILE FILENAME="SkyStream_TestV1.3.todo" CONTAINERID="ToDo" LOCALCOMMAND="" UNITNAME="" FORMNAME="" DESIGNCLASS=""/>
+        <FILE FILENAME="TiBL2\TiBL.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="TiBL" FORMNAME="frmTiBL2" DESIGNCLASS="" ADDITIONAL="TiBL2\TiBL.h"/>
+        <FILE FILENAME="Calibration\CMD.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="CMD" FORMNAME="" DESIGNCLASS=""/>
+        <FILE FILENAME="SIP_Protocol\SIPCmds.h" CONTAINERID="" LOCALCOMMAND="" UNITNAME="" FORMNAME="" DESIGNCLASS=""/>
+        <FILE FILENAME="SkyLoad2\Flash4Load.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="Flash4Load" FORMNAME="" DESIGNCLASS=""/>
+        <FILE FILENAME="SkyLoad2\ucoff.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="ucoff" FORMNAME="" DESIGNCLASS=""/>
+        <FILE FILENAME="SkyLoad2\dev_basic.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="dev_basic" FORMNAME="" DESIGNCLASS=""/>
+        <FILE FILENAME="SkyLoad2\dev_inverter.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="dev_inverter" FORMNAME="" DESIGNCLASS=""/>
+        <FILE FILENAME="SkyLoad2\dev_load.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="dev_load" FORMNAME="" DESIGNCLASS=""/>
+        <FILE FILENAME="SkyLoad2\sip_frame.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="sip_frame" FORMNAME="" DESIGNCLASS=""/>
+        <FILE FILENAME="SkyLoad2\sip_retry.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="sip_retry" FORMNAME="" DESIGNCLASS=""/>
+        <FILE FILENAME="SkyLoad2\dbuffer.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="dbuffer" FORMNAME="" DESIGNCLASS=""/>
+        <FILE FILENAME="SkyLoad2\dbuild.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="dbuild" FORMNAME="" DESIGNCLASS=""/>
+        <FILE FILENAME="SkyLoad2\ucomm.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="ucomm" FORMNAME="" DESIGNCLASS=""/>
+        <FILE FILENAME="SkyLoad2\icrc.cpp" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="icrc" FORMNAME="" DESIGNCLASS=""/>
+        <FILE FILENAME="SkyLoad2\ucrc.c" CONTAINERID="CCompiler" LOCALCOMMAND="" UNITNAME="ucrc" FORMNAME="" DESIGNCLASS=""/>
+      </FILELIST>
+      <IDEOPTIONS>
+        <VersionInfo>
+          <VersionInfo Name="IncludeVerInfo">False</VersionInfo>
+          <VersionInfo Name="AutoIncBuild">False</VersionInfo>
+          <VersionInfo Name="MajorVer">1</VersionInfo>
+          <VersionInfo Name="MinorVer">0</VersionInfo>
+          <VersionInfo Name="Release">0</VersionInfo>
+          <VersionInfo Name="Build">0</VersionInfo>
+          <VersionInfo Name="Debug">False</VersionInfo>
+          <VersionInfo Name="PreRelease">False</VersionInfo>
+          <VersionInfo Name="Special">False</VersionInfo>
+          <VersionInfo Name="Private">False</VersionInfo>
+          <VersionInfo Name="DLL">False</VersionInfo>
+          <VersionInfo Name="Locale">1033</VersionInfo>
+          <VersionInfo Name="CodePage">1252</VersionInfo>
+        </VersionInfo>
+        <VersionInfoKeys>
+          <VersionInfoKeys Name="CompanyName"></VersionInfoKeys>
+          <VersionInfoKeys Name="FileDescription"></VersionInfoKeys>
+          <VersionInfoKeys Name="FileVersion">1.0.0.0</VersionInfoKeys>
+          <VersionInfoKeys Name="InternalName"></VersionInfoKeys>
+          <VersionInfoKeys Name="LegalCopyright"></VersionInfoKeys>
+          <VersionInfoKeys Name="LegalTrademarks"></VersionInfoKeys>
+          <VersionInfoKeys Name="OriginalFilename"></VersionInfoKeys>
+          <VersionInfoKeys Name="ProductName"></VersionInfoKeys>
+          <VersionInfoKeys Name="ProductVersion">1.0.0.0</VersionInfoKeys>
+          <VersionInfoKeys Name="Comments"></VersionInfoKeys>
+        </VersionInfoKeys>
+        <Debugging>
+          <Debugging Name="DebugSourceDirs">$(BCB)\source\vcl</Debugging>
+        </Debugging>
+        <Parameters>
+          <Parameters Name="RunParams"></Parameters>
+          <Parameters Name="Launcher"></Parameters>
+          <Parameters Name="UseLauncher">False</Parameters>
+          <Parameters Name="DebugCWD"></Parameters>
+          <Parameters Name="HostApplication"></Parameters>
+          <Parameters Name="RemoteHost"></Parameters>
+          <Parameters Name="RemotePath"></Parameters>
+          <Parameters Name="RemoteParams"></Parameters>
+          <Parameters Name="RemoteLauncher"></Parameters>
+          <Parameters Name="UseRemoteLauncher">False</Parameters>
+          <Parameters Name="RemoteCWD"></Parameters>
+          <Parameters Name="RemoteDebug">False</Parameters>
+          <Parameters Name="Debug Symbols Search Path"></Parameters>
+          <Parameters Name="LoadAllSymbols">True</Parameters>
+          <Parameters Name="LoadUnspecifiedSymbols">False</Parameters>
+        </Parameters>
+        <Linker>
+          <Linker Name="LibPrefix"></Linker>
+          <Linker Name="LibSuffix"></Linker>
+          <Linker Name="LibVersion"></Linker>
+        </Linker>
+      </IDEOPTIONS>
+    </BCBPROJECT>
+		<Source>
+			<Source Name="MainSource">SkyStream_Test.cpp</Source>
+		</Source>
+		<buildevents/>
+	</CPlusPlusBuilder.Personality>
+	<StarTeamAssociation></StarTeamAssociation>
+	<StarTeamNonRelativeFiles></StarTeamNonRelativeFiles>
+</BorlandProject>
